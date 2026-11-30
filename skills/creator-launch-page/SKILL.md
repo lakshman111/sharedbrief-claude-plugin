@@ -1,6 +1,6 @@
 ---
 name: creator-launch-page
-description: "Use when the user asks SharedBrief to announce a creator\u2019s new offer in the creator context."
+description: "Use when the user asks SharedBrief to announce a creator’s new offer in the creator context."
 ---
 
 # Launch page

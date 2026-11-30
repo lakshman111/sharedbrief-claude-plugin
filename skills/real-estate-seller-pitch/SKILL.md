@@ -1,6 +1,6 @@
 ---
 name: real-estate-seller-pitch
-description: "Use when the user asks SharedBrief to present an agent\u2019s proposed selling approach in the real estate context."
+description: "Use when the user asks SharedBrief to present an agent’s proposed selling approach in the real estate context."
 ---
 
 # Seller pitch

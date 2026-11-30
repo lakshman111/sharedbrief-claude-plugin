@@ -1,6 +1,6 @@
 ---
 name: creator-media-kit
-description: "Use when the user asks SharedBrief to present a creator\u2019s verified audience and collaboration options in the creator context."
+description: "Use when the user asks SharedBrief to present a creator’s verified audience and collaboration options in the creator context."
 ---
 
 # Media kit

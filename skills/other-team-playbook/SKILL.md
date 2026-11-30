@@ -1,6 +1,6 @@
 ---
 name: other-team-playbook
-description: "Use when the user asks SharedBrief to document a team\u2019s operating practices when no more specific domain workflow applies."
+description: "Use when the user asks SharedBrief to document a team’s operating practices when no more specific domain workflow applies."
 ---
 
 # Team playbook
